@@ -1,0 +1,237 @@
+.hero {
+  width: 100%;
+  padding: 32px 16px 40px;
+  background-color: var(--cor-design-fundo);
+}
+
+.hero-container {
+  width: 100%;
+  max-width: 1136px;
+  min-height: auto;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 24px;
+}
+
+.hero-conteudo {
+  padding-right: 0;
+}
+
+.hero-selo {
+  width: fit-content;
+  padding: 4px 12px;
+  border-radius: 2px;
+  background-color: var(--cor-design-neutra);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--cor-design-azul);
+  font-family: var(--fonte-corpo);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.hero-selo img {
+  display: block;
+}
+
+.hero h1 {
+  max-width: 540px;
+  margin: 16px 0 12px;
+  color: var(--cor-design-texto);
+  font-size: 2.25rem;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+.hero-descricao {
+  max-width: 508px;
+  margin: 0 0 24px;
+  color: var(--cor-design-texto-suave);
+  font-family: var(--fonte-corpo);
+  font-size: 1rem;
+  line-height: 1.625;
+}
+
+.hero-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.hero-acoes .button {
+  width: 100%;
+}
+
+.hero-estatisticas {
+  width: 100%;
+  margin-top: 32px;
+  padding: 20px 16px 16px;
+  border-radius: 4px;
+  background-color: var(--cor-design-superficie);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.hero-estatistica {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hero-estatistica-valor {
+  font-size: 1.4rem;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.hero-estatistica-valor--laranja {
+  color: var(--cor-design-laranja-escura);
+}
+
+.hero-estatistica-valor--azul {
+  color: var(--cor-design-azul);
+}
+
+.hero-estatistica-valor--escuro {
+  color: var(--cor-design-texto);
+}
+
+.hero-estatistica span {
+  color: var(--cor-design-texto-suave);
+  font-family: var(--fonte-corpo);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.hero-imagem-container {
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: var(--cor-design-neutra);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.hero-imagem {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.hero-imagem-selo {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  left: 16px;
+  padding: 12px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-imagem-selo > img {
+  display: block;
+}
+
+.hero-imagem-selo div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hero-imagem-selo strong,
+.hero-imagem-selo span,
+.hero-imagem-selo small {
+  font-family: var(--fonte-corpo);
+}
+
+.hero-imagem-selo strong {
+  color: var(--cor-design-texto);
+  font-size: 0.875rem;
+}
+
+.hero-imagem-selo span {
+  color: var(--cor-design-texto-suave);
+  font-size: 0.75rem;
+}
+
+.hero-imagem-selo small {
+  padding: 4px 8px;
+  border-radius: 2px;
+  background-color: #D5E3FF;
+  color: var(--cor-design-azul);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hero-imagem-selo span,
+.hero-imagem-selo small {
+  display: none;
+}
+
+@media (min-width: 601px) {
+  .hero {
+    padding: 40px 24px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.75rem, 4.4vw, 3.5rem);
+  }
+
+  .hero-descricao {
+    font-size: 1.125rem;
+  }
+
+  .hero-acoes .button {
+    width: auto;
+  }
+
+  .hero-estatisticas {
+    gap: 24px;
+  }
+
+  .hero-estatistica-valor {
+    font-size: 1.75rem;
+  }
+
+  .hero-imagem-container {
+    height: 380px;
+  }
+
+  .hero-imagem-selo {
+    padding: 16px;
+  }
+
+  .hero-imagem-selo span,
+  .hero-imagem-selo small {
+    display: block;
+  }
+}
+
+@media (min-width: 901px) {
+  .hero-container {
+    min-height: 532px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-conteudo {
+    padding-right: 16px;
+  }
+
+  .hero-imagem-container {
+    height: 460px;
+  }
+}

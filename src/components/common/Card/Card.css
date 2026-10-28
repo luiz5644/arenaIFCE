@@ -1,0 +1,120 @@
+.card {
+  background-color: var(--cor-card);
+  border-radius: 8px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+
+.card--modalidade {
+  min-height: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-imagem {
+  width: 100%;
+  height: 180px;
+  display: block;
+  object-fit: cover;
+  border-radius: 4px;
+  background-color: var(--cor-design-neutra);
+}
+
+.card-conteudo {
+  flex: 1;
+}
+
+.card--modalidade .card-conteudo {
+  padding-top: 8px;
+}
+
+.card-titulo {
+  margin: 0;
+  color: var(--cor-design-texto);
+  font-family: var(--fonte-principal);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.375;
+}
+
+.card-descricao {
+  margin: 2px 0 0;
+  color: var(--cor-design-texto-suave);
+  font-family: var(--fonte-corpo);
+  font-size: 0.875rem;
+  line-height: 1.625;
+}
+
+.card-rodape {
+  margin-top: 16px;
+  padding: 12px 16px 8px;
+  border-radius: 2px;
+  background-color: var(--cor-design-superficie);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--cor-design-texto-suave);
+  font-size: 0.75rem;
+}
+
+.card-rodape strong {
+  color: var(--cor-design-laranja-escura);
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.card--azul .card-rodape strong {
+  color: var(--cor-design-azul);
+}
+
+.card--diferencial {
+  min-height: auto;
+  padding: 16px;
+}
+
+.card-icone {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card--laranja .card-icone {
+  background-color: rgba(167, 52, 0, 0.1);
+}
+
+.card--azul .card-icone {
+  background-color: rgba(69, 95, 135, 0.1);
+}
+
+.card-icone img {
+  display: block;
+}
+
+@media (min-width: 601px) {
+  .card--modalidade,
+  .card--diferencial {
+    padding: 24px;
+  }
+
+  .card--modalidade {
+    min-height: 392px;
+  }
+
+  .card--diferencial {
+    min-height: 262px;
+  }
+
+  .card-imagem {
+    height: 176px;
+  }
+
+  .card-rodape {
+    padding-top: 16px;
+  }
+}

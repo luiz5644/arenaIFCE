@@ -1,0 +1,40 @@
+.modalidades {
+  width: 100%;
+  padding: 40px 16px;
+  background-color: var(--cor-design-superficie);
+}
+
+.modalidades-container {
+  width: 100%;
+  max-width: var(--largura-container);
+  margin: 0 auto;
+  padding-inline: 0;
+}
+
+.modalidades-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 601px) {
+  .modalidades-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (min-width: 901px) {
+  .modalidades {
+    padding: 40px;
+  }
+
+  .modalidades-container {
+    padding-inline: 32px;
+  }
+
+  .modalidades-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

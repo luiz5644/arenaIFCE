@@ -1,3 +1,5 @@
+import './FeedbackMessage.css';
+
 function FeedbackMessage({ tipo, mensagem }) {
   if (!mensagem) {
     return null;

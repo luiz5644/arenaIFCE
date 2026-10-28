@@ -1,6 +1,9 @@
 import { useState } from 'react';
-import FeedbackMessage from './FeedbackMessage.jsx';
-import './Cadsatro.css';
+import FeedbackMessage from '../common/FeedbackMessage/FeedbackMessage.jsx';
+import FormField from '../common/FormField/FormField.jsx';
+import Button from '../common/Button/Button.jsx';
+import modalidades from '../../data/modalidades.js';
+import './Cadastro.css';
 
 function CadastroForm() {
   const [nome, setNome] = useState('');
@@ -138,59 +141,56 @@ function CadastroForm() {
           <FeedbackMessage tipo={feedback.tipo} mensagem={feedback.mensagem} />
 
           <form className="cadastro-formulario" onSubmit={handleSubmit} noValidate>
-            <div className="campo-grupo">
-              <label htmlFor="campo-nome" className="campo-label">
-                Nome Completo
-              </label>
-              <input
-                id="campo-nome"
-                type="text"
-                name="nome"
-                className={`campo-input ${errosCampos.nome ? 'campo-input--invalido' : ''}`}
-                placeholder="Ex: Victor Silva"
-                value={nome}
-                onChange={(e) => {
-                  setNome(e.target.value);
-                  limparErroCampo('nome');
-                }}
-                autoComplete="name"
-              />
-            </div>
+            <FormField
+              id="campo-nome"
+              label="Nome Completo"
+              type="text"
+              name="nome"
+              placeholder="Ex: Victor Silva"
+              value={nome}
+              onChange={(e) => {
+                setNome(e.target.value);
+                limparErroCampo('nome');
+              }}
+              autoComplete="name"
+              invalido={errosCampos.nome}
+              mensagemErro="Informe seu nome completo"
+              idErro="erro-nome"
+              required
+            />
 
-            <div className="campo-grupo">
-              <label htmlFor="campo-email" className="campo-label">
-                E-mail
-              </label>
-              <input
-                id="campo-email"
-                type="email"
-                name="email"
-                className={`campo-input ${errosCampos.email ? 'campo-input--invalido' : ''}`}
-                placeholder="Ex: seuemail@exemplo.com"
-                value={email}
-                onChange={(e) => {
-                  setEmail(e.target.value);
-                  limparErroCampo('email');
-                }}
-                autoComplete="email"
-              />
-            </div>
+            <FormField
+              id="campo-email"
+              label="E-mail"
+              type="email"
+              name="email"
+              placeholder="Ex: seuemail@exemplo.com"
+              value={email}
+              onChange={(e) => {
+                setEmail(e.target.value);
+                limparErroCampo('email');
+              }}
+              autoComplete="email"
+              invalido={errosCampos.email}
+              mensagemErro="Informe um e-mail válido"
+              idErro="erro-email"
+              required
+            />
 
-            <div className="campo-grupo">
-              <label htmlFor="campo-telefone" className="campo-label">
-                Telefone / WhatsApp
-              </label>
-              <input
-                id="campo-telefone"
-                type="tel"
-                name="telefone"
-                className={`campo-input ${errosCampos.telefone ? 'campo-input--invalido' : ''}`}
-                placeholder="Ex: (88) 99999-9999"
-                value={telefone}
-                onChange={handleTelefoneChange}
-                autoComplete="tel"
-              />
-            </div>
+            <FormField
+              id="campo-telefone"
+              label="Telefone / WhatsApp"
+              type="tel"
+              name="telefone"
+              placeholder="Ex: (88) 99999-9999"
+              value={telefone}
+              onChange={handleTelefoneChange}
+              autoComplete="tel"
+              invalido={errosCampos.telefone}
+              mensagemErro="Informe um telefone com DDD"
+              idErro="erro-telefone"
+              required
+            />
 
             <div className="campo-grupo">
               <label htmlFor="campo-modalidade" className="campo-label">
@@ -202,18 +202,28 @@ function CadastroForm() {
                   name="modalidade"
                   className={`campo-select ${errosCampos.modalidade ? 'campo-input--invalido' : ''}`}
                   value={modalidade}
+                  required
+                  aria-invalid={errosCampos.modalidade}
+                  aria-describedby={errosCampos.modalidade ? 'erro-modalidade' : undefined}
                   onChange={(e) => {
                     setModalidade(e.target.value);
                     limparErroCampo('modalidade');
                   }}
                 >
                   <option value="">Selecione uma modalidade</option>
-                  <option value="Beach Tennis">Beach Tennis</option>
-                  <option value="Vôlei de Praia">Vôlei de Praia</option>
-                  <option value="Futevôlei">Futevôlei</option>
+                  {modalidades.map(({ id, nome: nomeModalidade }) => (
+                    <option key={id} value={nomeModalidade}>
+                      {nomeModalidade}
+                    </option>
+                  ))}
                 </select>
                 <span className="select-seta" aria-hidden="true">▾</span>
               </div>
+              {errosCampos.modalidade && (
+                <p className="campo-erro" id="erro-modalidade" role="alert">
+                  Selecione uma modalidade
+                </p>
+              )}
             </div>
 
             <div className="seguranca-aviso">
@@ -237,9 +247,9 @@ function CadastroForm() {
               </p>
             </div>
 
-            <button type="submit" className="botao-submit">
+            <Button type="submit" className="botao-submit">
               Concluir Cadastro
-            </button>
+            </Button>
           </form>
 
           {clientes.length > 0 && (

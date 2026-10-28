@@ -4,42 +4,6 @@
    Compartilhado entre a equipe para manter a harmonia visual
    ========================================================================== */
 
-:root {
-  /* Paleta de Cores da Identidade Visual */
-  --cor-fundo: #FBF7EF;            /* Creme claro da página */
-  --cor-fundo-rodape: #F0EBE0;     /* Bege ligeiramente mais escuro para o rodapé */
-  --cor-card: #FFFFFF;             /* Branco puro para cards */
-  --cor-input-fundo: #F4EFE6;      /* Fundo creme suave dos campos */
-  
-  /* Cores de Destaque e Ação */
-  --cor-primaria: #C8461A;         /* Laranja terroso principal da marca */
-  --cor-primaria-hover: #AA3812;   /* Tom mais escuro para estados de foco/hover */
-  --cor-secundaria: #4B6490;       /* Azul acinzentado de apoio */
-
-  /* Tipografia e Cores de Texto */
-  --cor-texto: #2B2420;            /* Marrom/cinza escuro para leitura confortável */
-  --cor-texto-suave: #6E655F;      /* Cinza amarronzado para subtítulos e rótulos */
-  --cor-texto-claro: #A39B95;      /* Textos auxiliares e placeholders */
-
-  /* Feedback e Validação */
-  --cor-sucesso: #2E7D32;          /* Verde para confirmações */
-  --cor-sucesso-fundo: #E8F5E9;    /* Fundo suave do card de sucesso */
-  --cor-sucesso-borda: #A5D6A7;
-  --cor-erro: #D32F2F;             /* Vermelho terroso para alertas de erro */
-  --cor-erro-fundo: #FFEBEE;       /* Fundo suave do card de erro */
-  --cor-erro-borda: #FFCDD2;
-
-  /* Bordas, Sombras e Raios */
-  --borda-raio-pequeno: 6px;
-  --borda-raio: 12px;
-  --borda-raio-grande: 20px;
-  --sombra-card: 0 10px 30px rgba(43, 36, 32, 0.08);
-  --sombra-botao: 0 4px 12px rgba(200, 70, 26, 0.25);
-
-  /* Tipografia */
-  --fonte-principal: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-}
-
 /* Estrutura principal da aplicação */
 .app-container {
   display: flex;

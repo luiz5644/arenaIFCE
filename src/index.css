@@ -2,6 +2,49 @@
    RESET E ESTILOS BASE - ARENA SUNSET
    ========================================================================== */
 
+:root {
+  --cor-fundo: #FBF7EF;
+  --cor-fundo-alternativo: #F6F3EC;
+  --cor-fundo-rodape: #F0EBE0;
+  --cor-card: #FFFFFF;
+  --cor-input-fundo: #F4EFE6;
+
+  --cor-primaria: #C8461A;
+  --cor-primaria-escura: #A73400;
+  --cor-primaria-hover: #AA3812;
+  --cor-secundaria: #4B6490;
+
+  --cor-texto: #2B2420;
+  --cor-texto-suave: #6E655F;
+  --cor-texto-claro: #A39B95;
+
+  --cor-sucesso: #2E7D32;
+  --cor-sucesso-fundo: #E8F5E9;
+  --cor-sucesso-borda: #A5D6A7;
+  --cor-erro: #D32F2F;
+  --cor-erro-fundo: #FFEBEE;
+  --cor-erro-borda: #FFCDD2;
+
+  --borda-raio-pequeno: 6px;
+  --borda-raio: 12px;
+  --borda-raio-grande: 20px;
+  --sombra-card: 0 10px 30px rgba(43, 36, 32, 0.08);
+  --sombra-botao: 0 4px 12px rgba(200, 70, 26, 0.25);
+
+  --fonte-principal: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --fonte-corpo: 'Inter', system-ui, sans-serif;
+  --largura-container: 1200px;
+
+  --cor-design-fundo: #FCF9F2;
+  --cor-design-superficie: #F6F3EC;
+  --cor-design-neutra: #F1EEE7;
+  --cor-design-laranja: #CB4914;
+  --cor-design-laranja-escura: #A73400;
+  --cor-design-azul: #455F87;
+  --cor-design-texto: #1C1C18;
+  --cor-design-texto-suave: #594139;
+}
+
 *,
 *::before,
 *::after {
@@ -17,9 +60,9 @@ html {
 
 body {
   min-height: 100vh;
-  background-color: #FBF7EF;
-  color: #2B2420;
-  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: var(--fonte-principal);
   line-height: 1.5;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
