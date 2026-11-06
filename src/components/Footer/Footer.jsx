@@ -17,7 +17,7 @@ function Footer() {
     <footer className="footer-principal" role="contentinfo">
       <div className="footer-container">
         <div className="footer-grid">
-          
+
           <div className="footer-coluna footer-coluna--marca">
             <div className="footer-logo-bloco">
               <h3 className="footer-logo-nome">Arena Sunset</h3>
@@ -36,7 +36,7 @@ function Footer() {
               <p>Praia dos Esportes</p>
               <p>CEP 60000-000</p>
               <a
-                href="https://maps.google.com"
+                href="https:
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-link-destaque"
@@ -67,10 +67,10 @@ function Footer() {
               <a href="tel:+558832221000" className="footer-contato-link">
                 (88) 3222-1000
               </a>
-              
+
               <div className="footer-redes-sociais" aria-label="Redes Sociais">
                 <a
-                  href="https://instagram.com"
+                  href="https:
                   target="_blank"
                   rel="noopener noreferrer"
                   className="footer-social-btn"
@@ -94,7 +94,7 @@ function Footer() {
                 </a>
 
                 <a
-                  href="https://whatsapp.com"
+                  href="https:
                   target="_blank"
                   rel="noopener noreferrer"
                   className="footer-social-btn"
@@ -116,7 +116,7 @@ function Footer() {
                 </a>
 
                 <a
-                  href="https://facebook.com"
+                  href="https:
                   target="_blank"
                   rel="noopener noreferrer"
                   className="footer-social-btn"

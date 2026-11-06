@@ -1,6 +1,4 @@
-/* ==========================================================================
-   RESET E ESTILOS BASE - ARENA SUNSET
-   ========================================================================== */
+
 
 :root {
   --cor-fundo: #FBF7EF;
@@ -54,7 +52,7 @@
 }
 
 html {
-  scroll-behavior: smooth; /* Permite rolagem suave ao clicar em links âncora como #cadastro */
+  scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -76,7 +74,7 @@ body {
   width: 100%;
 }
 
-/* Links e botões com foco acessível */
+
 a {
   color: inherit;
   text-decoration: none;

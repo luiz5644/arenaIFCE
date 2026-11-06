@@ -1,6 +1,4 @@
-/* ==========================================================================
-   ESTILOS DO RODAPÉ (Footer.css)
-   ========================================================================== */
+
 
 .footer-principal {
   width: 100%;
@@ -17,7 +15,7 @@
   margin: 0 auto;
 }
 
-/* Grade de 4 Colunas no Desktop */
+
 .footer-grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1fr;
@@ -31,7 +29,7 @@
   text-align: left;
 }
 
-/* Coluna 1: Marca */
+
 .footer-logo-bloco {
   display: flex;
   flex-direction: column;
@@ -63,7 +61,7 @@
   max-width: 320px;
 }
 
-/* Títulos das Colunas */
+
 .footer-coluna-titulo {
   font-size: 0.85rem;
   font-weight: 700;
@@ -73,7 +71,7 @@
   margin: 0 0 16px 0;
 }
 
-/* Textos e Listas do Rodapé */
+
 .footer-conteudo-texto {
   display: flex;
   flex-direction: column;
@@ -98,7 +96,7 @@
   transform: translateX(2px);
 }
 
-/* Horários de Funcionamento */
+
 .footer-lista-horarios {
   list-style: none;
   padding: 0;
@@ -126,7 +124,7 @@
   color: var(--cor-texto-suave, #6E655F);
 }
 
-/* Contato e Ícones Sociais */
+
 .footer-conteudo-contato {
   display: flex;
   flex-direction: column;
@@ -144,7 +142,7 @@
   color: var(--cor-primaria, #C8461A);
 }
 
-/* Ícones Sociais em Quadradinhos com Borda */
+
 .footer-redes-sociais {
   display: flex;
   align-items: center;
@@ -174,14 +172,14 @@
   box-shadow: 0 4px 10px rgba(200, 70, 26, 0.2);
 }
 
-/* Linha Divisória */
+
 .footer-divisor {
   border: none;
   border-top: 1px solid rgba(43, 36, 32, 0.12);
   margin: 48px 0 24px;
 }
 
-/* Faixa Inferior */
+
 .footer-inferior {
   display: flex;
   justify-content: space-between;
@@ -213,11 +211,9 @@
   color: var(--cor-primaria, #C8461A);
 }
 
-/* ==========================================================================
-   RESPONSIVIDADE (Mobile-First)
-   ========================================================================== */
 
-/* Telas Médias / Tablets */
+
+
 @media (max-width: 900px) {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
@@ -225,7 +221,7 @@
   }
 }
 
-/* Celulares */
+
 @media (max-width: 600px) {
   .footer-principal {
     padding: 48px 18px 28px;

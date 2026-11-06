@@ -1,10 +1,6 @@
-/* ==========================================================================
-   ARENA SUNSET - SISTEMA DE DESIGN & VARIÁVEIS GLOBAIS
-   Trabalho Acadêmico - Incremento 01 (Web 2)
-   Compartilhado entre a equipe para manter a harmonia visual
-   ========================================================================== */
 
-/* Estrutura principal da aplicação */
+
+
 .app-container {
   display: flex;
   flex-direction: column;
