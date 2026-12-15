@@ -22,6 +22,9 @@
   --cor-erro: #D32F2F;
   --cor-erro-fundo: #FFEBEE;
   --cor-erro-borda: #FFCDD2;
+  --cor-alerta: #8A5A00;
+  --cor-alerta-fundo: #FFF6E5;
+  --cor-alerta-borda: #F0D08C;
 
   --borda-raio-pequeno: 6px;
   --borda-raio: 12px;
@@ -32,6 +35,7 @@
   --fonte-principal: 'Plus Jakarta Sans', system-ui, sans-serif;
   --fonte-corpo: 'Inter', system-ui, sans-serif;
   --largura-container: 1200px;
+  --altura-navbar: 80px;
 
   --cor-design-fundo: #FCF9F2;
   --cor-design-superficie: #F6F3EC;
@@ -78,6 +82,10 @@ body {
 a {
   color: inherit;
   text-decoration: none;
+}
+
+section[id] {
+  scroll-margin-top: calc(var(--altura-navbar) + 16px);
 }
 
 button {

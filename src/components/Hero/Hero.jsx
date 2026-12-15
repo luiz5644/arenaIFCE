@@ -27,8 +27,8 @@ function Hero() {
           </p>
 
           <div className="hero-acoes">
-            <Button href="#estrutura" variante="secundario">Conheça a Arena</Button>
-            <Button href="#modalidades" variante="suave">Explorar Modalidades</Button>
+            <Button to="/#estrutura" variante="secundario">Conheça a Arena</Button>
+            <Button to="/#modalidades" variante="suave">Explorar Modalidades</Button>
           </div>
 
           <div className="hero-estatisticas">

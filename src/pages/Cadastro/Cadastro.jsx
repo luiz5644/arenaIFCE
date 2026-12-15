@@ -1,11 +1,11 @@
 import { useState } from 'react';
-import FeedbackMessage from '../common/FeedbackMessage/FeedbackMessage.jsx';
-import FormField from '../common/FormField/FormField.jsx';
-import Button from '../common/Button/Button.jsx';
+import FeedbackMessage from '../../components/common/FeedbackMessage/FeedbackMessage.jsx';
+import FormField from '../../components/common/FormField/FormField.jsx';
+import Button from '../../components/common/Button/Button.jsx';
 import modalidades from '../../data/modalidades.js';
 import './Cadastro.css';
 
-function CadastroForm() {
+function Cadastro() {
   const [nome, setNome] = useState('');
   const [email, setEmail] = useState('');
   const [telefone, setTelefone] = useState('');
@@ -266,4 +266,4 @@ function CadastroForm() {
   );
 }
 
-export default CadastroForm;
+export default Cadastro;

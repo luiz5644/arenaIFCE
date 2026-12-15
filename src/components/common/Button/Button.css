@@ -20,6 +20,12 @@
   transform: translateY(-1px);
 }
 
+.button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
 .button--primario {
   background-color: var(--cor-design-laranja);
   color: #FFFFFF;

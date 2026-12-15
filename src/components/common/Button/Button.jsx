@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import './Button.css';
 
 function Button({
@@ -6,10 +7,19 @@ function Button({
   onClick,
   variante = 'primario',
   href,
+  to,
   className = '',
   ...props
 }) {
   const classes = `button button--${variante} ${className}`.trim();
+
+  if (to) {
+    return (
+      <Link to={to} onClick={onClick} className={classes} {...props}>
+        {children}
+      </Link>
+    );
+  }
 
   if (href) {
     return (

@@ -36,7 +36,7 @@ function Footer() {
               <p>Praia dos Esportes</p>
               <p>CEP 60000-000</p>
               <a
-                href="https:
+                href="https://www.google.com/maps/search/?api=1&query=Av.+Beira+Mar,+1500,+Fortaleza"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-link-destaque"
@@ -70,7 +70,7 @@ function Footer() {
 
               <div className="footer-redes-sociais" aria-label="Redes Sociais">
                 <a
-                  href="https:
+                  href="https://www.instagram.com/arenasunset"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="footer-social-btn"
@@ -94,7 +94,7 @@ function Footer() {
                 </a>
 
                 <a
-                  href="https:
+                  href="https://wa.me/558832221000"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="footer-social-btn"
@@ -116,7 +116,7 @@ function Footer() {
                 </a>
 
                 <a
-                  href="https:
+                  href="https://www.facebook.com/arenasunset"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="footer-social-btn"
