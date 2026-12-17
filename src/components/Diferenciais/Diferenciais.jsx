@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Card from '../common/Card/Card.jsx';
 import SectionTitle from '../common/SectionTitle/SectionTitle.jsx';
 import diferenciais from '../../data/diferenciais.js';
@@ -45,10 +46,10 @@ function Diferenciais() {
             <strong>Equipamentos inclusos nas aulas experimentais</strong>
             <p>Fornecemos raquetes e bolas oficiais para iniciantes sem custo adicional.</p>
           </div>
-          <a href="#cadastro">
+          <Link to="/cadastro">
             Agendar horário
             <img src={setaIcone} alt="" aria-hidden="true" />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

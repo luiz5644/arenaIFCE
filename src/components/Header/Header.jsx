@@ -1,36 +1,58 @@
 import { useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import Button from '../common/Button/Button.jsx';
 import logoArenaSunset from '../../assets/logo-arena-sunset.png';
-import usuarioIcone from '../../assets/icone-usuario.svg';
 import './Header.css';
 
 function Header() {
   const [menuAberto, setMenuAberto] = useState(false);
+  const { pathname } = useLocation();
 
   function fecharMenu() {
     setMenuAberto(false);
   }
 
+  function linkAtivo(destino) {
+    return pathname === destino;
+  }
+
+  const linksNavegacao = [
+    { to: '/', rotulo: 'Início' },
+    { to: '/clima', rotulo: 'Clima & Jogos' },
+    { to: '/cadastro', rotulo: 'Cadastro' },
+  ];
+
   return (
     <header className="header-principal" id="inicio">
       <div className="header-container">
-        <a className="header-marca" href="#inicio" aria-label="Arena Sunset - Início">
+        <Link
+          className="header-marca"
+          to="/"
+          onClick={fecharMenu}
+          aria-label="Arena Sunset - Início"
+        >
           <img className="header-logo" src={logoArenaSunset} alt="" />
           <span className="header-identidade">
             <strong>Arena Sunset</strong>
             <small>BEACH SPORTS</small>
           </span>
-        </a>
+        </Link>
 
         <nav
           id="navegacao-principal"
           className={`header-navegacao ${menuAberto ? 'header-navegacao--aberta' : ''}`}
           aria-label="Navegação principal"
         >
-          <a href="#inicio" onClick={fecharMenu}>Início</a>
-          <a href="#modalidades" onClick={fecharMenu}>Modalidades</a>
-          <a href="#estrutura" onClick={fecharMenu}>Estrutura</a>
-          <a href="#cadastro" onClick={fecharMenu}>Cadastro</a>
+          {linksNavegacao.map(({ to, rotulo }) => (
+            <Link
+              key={to}
+              to={to}
+              className={linkAtivo(to) ? 'header-link--ativo' : ''}
+              onClick={fecharMenu}
+            >
+              {rotulo}
+            </Link>
+          ))}
         </nav>
 
         <div className="header-acoes">
@@ -66,10 +88,9 @@ function Header() {
               )}
             </svg>
           </button>
-          <Button href="#cadastro" variante="primario">Cadastrar</Button>
-          <span className="header-usuario" aria-hidden="true">
-            <img src={usuarioIcone} alt="" />
-          </span>
+          <Button to="/cadastro" variante="primario" onClick={fecharMenu}>
+            Cadastrar
+          </Button>
         </div>
       </div>
     </header>

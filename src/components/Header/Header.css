@@ -1,8 +1,11 @@
 .header-principal {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   width: 100%;
   min-height: 80px;
   background-color: var(--cor-design-fundo);
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
 }
 
 .header-container {
@@ -89,8 +92,13 @@
   transition: color 0.2s ease;
 }
 
-.header-navegacao a:hover {
+.header-navegacao a:hover,
+.header-navegacao a.header-link--ativo {
   color: var(--cor-design-laranja);
+}
+
+.header-navegacao a.header-link--ativo {
+  font-weight: 700;
 }
 
 .header-acoes {
@@ -119,20 +127,6 @@
 .header-acoes .button {
   min-height: 40px;
   padding-inline: 14px;
-}
-
-.header-usuario {
-  width: 32px;
-  height: 32px;
-  border-radius: 12px;
-  background-color: var(--cor-design-laranja-escura);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.header-usuario img {
-  display: block;
 }
 
 @media (min-width: 481px) {
@@ -172,6 +166,7 @@
 
   .header-navegacao a {
     padding: 0;
+    white-space: nowrap;
   }
 
   .header-menu-botao {

@@ -54,8 +54,12 @@
 }
 
 html {
-  scroll-behavior: smooth; /* Permite rolagem suave ao clicar em links âncora como #cadastro */
+  scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+}
+
+section[id] {
+  scroll-margin-top: 80px;
 }
 
 body {

@@ -1,21 +1,22 @@
+import { useEffect } from 'react';
+import { Outlet, useLocation } from 'react-router-dom';
 import Header from './components/Header/Header.jsx';
-import Hero from './components/Hero/Hero.jsx';
-import Modalidades from './components/Modalidades/Modalidades.jsx';
-import Diferenciais from './components/Diferenciais/Diferenciais.jsx';
-import CadastroForm from './components/Cadastro/CadastroForm.jsx';
 import Footer from './components/Footer/Footer.jsx';
 import './App.css';
 
 function App() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [pathname]);
+
   return (
     <div className="app-container">
       <Header />
 
       <main className="app-main">
-        <Hero />
-        <Modalidades />
-        <Diferenciais />
-        <CadastroForm />
+        <Outlet />
       </main>
 
       <Footer />
